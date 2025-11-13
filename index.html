@@ -1,0 +1,601 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Phone</title>
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+</head>
+
+<body>
+    <main>
+        <section>
+            <div class="container mx-auto flex items-center justify-center py-[25px]">
+                <div class="relative flex items-center justify-center">
+                    <button id="bezuk"
+                        class="absolute cursor-pointer left-[-5px] top-[80px] w-[6px] h-[40px] bg-[#555] rounded-l-[5px]">
+                    </button>
+                    <button
+                        class="absolute cursor-pointer left-[-5px] top-[140px] w-[6px] h-[60px] bg-[#555] rounded-l-[5px]">
+                    </button>
+                    <button
+                        class="absolute cursor-pointer left-[-5px] top-[215px] w-[6px] h-[60px] bg-[#555] rounded-l-[5px]">
+                    </button>
+
+                    <button id="ochirish"
+                        class="absolute cursor-pointer right-[-5px] top-[190px] w-[6px] h-[70px] bg-[#555] rounded-r-[5px]">
+                    </button>
+                    <div
+                        class="max-w-[390px] cursor-pointer relative w-full h-[704px] border-[5px] rounded-[28px] overflow-hidden">
+                        <div id="ekran-home"
+                            class="bg-[url('./assets/images/bg-fone.jpg')] bg-cover object-cover bg-no-repeat bg-center h-screen">
+                            <div class="flex items-center gap-[40px] px-[20px]">
+                                <div>
+                                    <p class="text-[white] text-[14px]">Uzmobile</p>
+                                </div>
+                                <div class="bg-black w-[160px] h-[33px] rounded-bl-[15px] rounded-br-[15px]">
+                                </div>
+                                <div class="flex items-center gap-[4px] border-b-[2px] border-b-[#E3E3E8]">
+                                    <img class="w-[14px] h-[14px]" src="./assets/images/signal.svg" alt="">
+                                    <p class="text-[white] font-bold text-[12px]">LTE</p>
+                                    <img src="./assets/images/battarey.svg" alt="battarey">
+                                </div>
+                            </div>
+                            <div>
+                                <h1 id="clock"
+                                    class="text-[96px] text-center font-semibold tracking-[-1.5px] text-white [text-shadow:0_2px_6px_rgba(0,0,0,0.4)] pt-[0px]">
+                                    18:07</h1>
+                            </div>
+                            <div class="px-[20px] pt-[460px]">
+                                <div class="flex items-center justify-between">
+                                    <span class="bg-[#E3E3E8]/50 p-[5px] rounded-[50%]"> <img class=""
+                                            src="./assets/images/camera.svg" alt="camera">
+                                    </span>
+                                    <span id="home"
+                                        class="w-[150px] border-b-[5px] border-[#E3E3E8]/50 ml-[60px] mt-[25px]"></span>
+                                    <span class="bg-[#E3E3E8]/50 p-[5px] rounded-[50%] ml-[60px]"> <img class=""
+                                            src="./assets/images/fontar.svg" alt="fonar">
+                                    </span>
+                                </div>
+                            </div>
+                        </div>
+                        <div id="ichki-ekran"
+                            class="bg-[url('./assets/images/bg-fone.jpg')] hidden bg-cover object-cover bg-no-repeat bg-center h-screen">
+                            <div class="flex items-center gap-[40px] px-[20px]">
+                                <div>
+                                    <p class="text-[white] text-[14px]">Uzmobile</p>
+                                </div>
+                                <div class="bg-black w-[160px] h-[33px] rounded-bl-[15px] rounded-br-[15px]">
+                                </div>
+                                <div class="flex items-center gap-[4px] border-b-[2px] border-b-[#E3E3E8]">
+                                    <img class="w-[14px] h-[14px]" src="./assets/images/signal.svg" alt="">
+                                    <p class="text-[white] font-bold text-[12px]">LTE</p>
+                                    <img src="./assets/images/battarey.svg" alt="battarey">
+                                </div>
+                            </div>
+                            <div class="grid grid-cols-5 gap-[10px] px-[20px] py-[20px]">
+                                <div class="flex flex-col items-center justify-center">
+                                    <img class="w-[280px] h-[60px] rounded-[10px]" src="./assets/images/chroome.png"
+                                        alt="app">
+                                    <p class="text-[white] text-[12px]">App Stre</p>
+                                </div>
+                                <div class="flex flex-col items-center  overflow-hidden justify-center">
+                                    <img class="w-[320px] h-[65px]" src="./assets/images/mail.png" alt="app">
+                                    <p class="text-[white] text-[12px]">Почта</p>
+                                </div>
+                                <div class="flex flex-col items-center  overflow-hidden justify-center">
+                                    <img class="w-[320px] h-[65px]" src="./assets/images/clock.png" alt="app">
+                                    <p class="text-[white] text-[12px]">Почта</p>
+                                </div>
+                            </div>
+                            <div class="px-[20px] mt-[415px]">
+                                <div
+                                    class="flex bg-[whitesmoke]/20 items-center gap-[35px] rounded-[50px] py-[7px] justify-center">
+                                    <span id="callView" class="bg-[#34C759]  rounded-[99px] p-[8px] p-[4px]">
+                                        <img class="w-[40px] h-[40px]" src="./assets/images/calls.svg" alt="calls">
+                                    </span>
+                                    <span class="bg-[#34C759] rounded-[99px] p-[8px]">
+                                        <img class="w-[40px] h-[40px]" src="./assets/images/sms.svg" alt="sms">
+                                    </span>
+                                    <span class="bg-[gray] rounded-[99px] p-[8px]"">
+                                        <img class=" w-[40px] h-[40px]" src="./assets/images/camera.svg" alt="">
+                                    </span>
+                                </div>
+                            </div>
+
+                        </div>
+                        <div id=""
+                            class="absolute ekran z-1 px-[5px] w-full h-full top-0 rounded-[28px] p-[2px] bg-black left-0">
+
+                        </div>
+                        <div id="call" class="px-[20px] relative hidden w-[380px] bg-[black]">
+                            <h1 class="text-[white] font-bold text-[24px] pt-[8px]">Недавние</h1>
+                            <div class="w-full mt-[10px]">
+                                <input
+                                    class="border-[1px] w-full rounded-[5px] py-[5px] border-[#E3E3E8] bg-[#E3E3E8]/90 px-[10px] outline-none"
+                                    placeholder="Поиск" type="search">
+                            </div>
+                            <div
+                                class="pt-[25px] flex flex-col gap-[7px] overflow-auto  scrollbar  [&::-webkit-scrollbar]:w-2 scrollbar-thumb-gray-100 hover:scrollbar-thumb-gray-100 scrollbar-track-gray-200 h-[600px] scrollbar-hidden py-[25px]">
+                                <div class="flex pb-[5px] items-center justify-between">
+                                    <div class="flex gap-[15px]">
+                                        <img class="w-[40px] h-[40px] rounded-[50%]" src="../assets/images/bg-fone.jpg"
+                                            alt="">
+                                        <div class="flex flex-col justify-between gap-[0px]">
+                                            <h2 class="text-[16px] font-bold text-[white]">Begzod</h2>
+                                            <div class="flex items-center gap-[5px]">
+                                                <img class="w-[16px] h-[16px]" src="../assets/images/call.svg"
+                                                    alt="call">
+                                                <p class="text-[12px] text-[gray]">сотовый</p>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    <div class="flex items-center gap-[7px]">
+                                        <p class="text-[12px] text-[gray]">11:27</p>
+                                        <img src="../assets/images/report.svg" alt="report">
+                                    </div>
+                                </div>
+                                <hr class="border-[1px] border-[gray]/50">
+                                <div class="flex pb-[5px] items-center justify-between">
+                                    <div class="flex gap-[15px]">
+                                        <img class="w-[40px] h-[40px] rounded-[50%]" src="../assets/images/bg-fone.jpg"
+                                            alt="">
+                                        <div class="flex flex-col justify-between gap-[0px]">
+                                            <h2 class="text-[16px] font-bold text-[white]">Begzod</h2>
+                                            <div class="flex items-center gap-[5px]">
+                                                <img class="w-[16px] h-[16px]" src="../assets/images/call.svg"
+                                                    alt="call">
+                                                <p class="text-[12px] text-[gray]">сотовый</p>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    <div class="flex items-center gap-[7px]">
+                                        <p class="text-[12px] text-[gray]">11:27</p>
+                                        <img src="../assets/images/report.svg" alt="report">
+                                    </div>
+                                </div>
+                                <hr class="border-[1px] border-[gray]/50">
+                                <div class="flex pb-[5px] items-center justify-between">
+                                    <div class="flex gap-[15px]">
+                                        <img class="w-[40px] h-[40px] rounded-[50%]" src="../assets/images/bg-fone.jpg"
+                                            alt="">
+                                        <div class="flex flex-col justify-between gap-[0px]">
+                                            <h2 class="text-[16px] font-bold text-[white]">Begzod</h2>
+                                            <div class="flex items-center gap-[5px]">
+                                                <img class="w-[16px] h-[16px]" src="../assets/images/call.svg"
+                                                    alt="call">
+                                                <p class="text-[12px] text-[gray]">сотовый</p>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    <div class="flex items-center gap-[7px]">
+                                        <p class="text-[12px] text-[gray]">11:27</p>
+                                        <img src="../assets/images/report.svg" alt="report">
+                                    </div>
+                                </div>
+                                <hr class="border-[1px] border-[gray]/50">
+
+                                <div class="flex pb-[5px] items-center justify-between">
+                                    <div class="flex gap-[15px]">
+                                        <img class="w-[40px] h-[40px] rounded-[50%]" src="../assets/images/bg-fone.jpg"
+                                            alt="">
+                                        <div class="flex flex-col justify-between gap-[0px]">
+                                            <h2 class="text-[16px] font-bold text-[white]">Begzod</h2>
+                                            <div class="flex items-center gap-[5px]">
+                                                <img class="w-[16px] h-[16px]" src="../assets/images/call.svg"
+                                                    alt="call">
+                                                <p class="text-[12px] text-[gray]">сотовый</p>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    <div class="flex items-center gap-[7px]">
+                                        <p class="text-[12px] text-[gray]">11:27</p>
+                                        <img src="../assets/images/report.svg" alt="report">
+                                    </div>
+                                </div>
+                                <hr class="border-[1px] border-[gray]/50">
+                                <div class="flex pb-[5px] items-center justify-between">
+                                    <div class="flex gap-[15px]">
+                                        <img class="w-[40px] h-[40px] rounded-[50%]" src="../assets/images/bg-fone.jpg"
+                                            alt="">
+                                        <div class="flex flex-col justify-between gap-[0px]">
+                                            <h2 class="text-[16px] font-bold text-[white]">Begzod</h2>
+                                            <div class="flex items-center gap-[5px]">
+                                                <img class="w-[16px] h-[16px]" src="../assets/images/call.svg"
+                                                    alt="call">
+                                                <p class="text-[12px] text-[gray]">сотовый</p>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    <div class="flex items-center gap-[7px]">
+                                        <p class="text-[12px] text-[gray]">11:27</p>
+                                        <img src="../assets/images/report.svg" alt="report">
+                                    </div>
+                                </div>
+                                <hr class="border-[1px] border-[gray]/50">
+                                <div class="flex pb-[5px] items-center justify-between">
+                                    <div class="flex gap-[15px]">
+                                        <img class="w-[40px] h-[40px] rounded-[50%]" src="../assets/images/bg-fone.jpg"
+                                            alt="">
+                                        <div class="flex flex-col justify-between gap-[0px]">
+                                            <h2 class="text-[16px] font-bold text-[white]">Begzod</h2>
+                                            <div class="flex items-center gap-[5px]">
+                                                <img class="w-[16px] h-[16px]" src="../assets/images/call.svg"
+                                                    alt="call">
+                                                <p class="text-[12px] text-[gray]">сотовый</p>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    <div class="flex items-center gap-[7px]">
+                                        <p class="text-[12px] text-[gray]">11:27</p>
+                                        <img src="../assets/images/report.svg" alt="report">
+                                    </div>
+                                </div>
+                                <hr class="border-[1px] border-[gray]/50">
+                                <div class="flex pb-[5px] items-center justify-between">
+                                    <div class="flex gap-[15px]">
+                                        <img class="w-[40px] h-[40px] rounded-[50%]" src="../assets/images/bg-fone.jpg"
+                                            alt="">
+                                        <div class="flex flex-col justify-between gap-[0px]">
+                                            <h2 class="text-[16px] font-bold text-[white]">Begzod</h2>
+                                            <div class="flex items-center gap-[5px]">
+                                                <img class="w-[16px] h-[16px]" src="../assets/images/call.svg"
+                                                    alt="call">
+                                                <p class="text-[12px] text-[gray]">сотовый</p>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    <div class="flex items-center gap-[7px]">
+                                        <p class="text-[12px] text-[gray]">11:27</p>
+                                        <img src="../assets/images/report.svg" alt="report">
+                                    </div>
+                                </div>
+                                <hr class="border-[1px] border-[gray]/50">
+                                <div class="flex pb-[5px] items-center justify-between">
+                                    <div class="flex gap-[15px]">
+                                        <img class="w-[40px] h-[40px] rounded-[50%]" src="../assets/images/bg-fone.jpg"
+                                            alt="">
+                                        <div class="flex flex-col justify-between gap-[0px]">
+                                            <h2 class="text-[16px] font-bold text-[white]">Begzod</h2>
+                                            <div class="flex items-center gap-[5px]">
+                                                <img class="w-[16px] h-[16px]" src="../assets/images/call.svg"
+                                                    alt="call">
+                                                <p class="text-[12px] text-[gray]">сотовый</p>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    <div class="flex items-center gap-[7px]">
+                                        <p class="text-[12px] text-[gray]">11:27</p>
+                                        <img src="../assets/images/report.svg" alt="report">
+                                    </div>
+                                </div>
+                                <hr class="border-[1px] border-[gray]/50">
+                                <div class="flex pb-[5px] items-center justify-between">
+                                    <div class="flex gap-[15px]">
+                                        <img class="w-[40px] h-[40px] rounded-[50%]" src="../assets/images/bg-fone.jpg"
+                                            alt="">
+                                        <div class="flex flex-col justify-between gap-[0px]">
+                                            <h2 class="text-[16px] font-bold text-[white]">Begzod</h2>
+                                            <div class="flex items-center gap-[5px]">
+                                                <img class="w-[16px] h-[16px]" src="../assets/images/call.svg"
+                                                    alt="call">
+                                                <p class="text-[12px] text-[gray]">сотовый</p>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    <div class="flex items-center gap-[7px]">
+                                        <p class="text-[12px] text-[gray]">11:27</p>
+                                        <img src="../assets/images/report.svg" alt="report">
+                                    </div>
+                                </div>
+                                <hr class="border-[1px] border-[gray]/50">
+                                <div class="flex pb-[5px] items-center justify-between">
+                                    <div class="flex gap-[15px]">
+                                        <img class="w-[40px] h-[40px] rounded-[50%]" src="../assets/images/bg-fone.jpg"
+                                            alt="">
+                                        <div class="flex flex-col justify-between gap-[0px]">
+                                            <h2 class="text-[16px] font-bold text-[white]">Begzod</h2>
+                                            <div class="flex items-center gap-[5px]">
+                                                <img class="w-[16px] h-[16px]" src="../assets/images/call.svg"
+                                                    alt="call">
+                                                <p class="text-[12px] text-[gray]">сотовый</p>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    <div class="flex items-center gap-[7px]">
+                                        <p class="text-[12px] text-[gray]">11:27</p>
+                                        <img src="../assets/images/report.svg" alt="report">
+                                    </div>
+                                </div>
+                                <hr class="border-[1px] border-[gray]/50">
+                                <div class="flex pb-[5px] items-center justify-between">
+                                    <div class="flex gap-[15px]">
+                                        <img class="w-[40px] h-[40px] rounded-[50%]" src="../assets/images/bg-fone.jpg"
+                                            alt="">
+                                        <div class="flex flex-col justify-between gap-[0px]">
+                                            <h2 class="text-[16px] font-bold text-[white]">Begzod</h2>
+                                            <div class="flex items-center gap-[5px]">
+                                                <img class="w-[16px] h-[16px]" src="../assets/images/call.svg"
+                                                    alt="call">
+                                                <p class="text-[12px] text-[gray]">сотовый</p>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    <div class="flex items-center gap-[7px]">
+                                        <p class="text-[12px] text-[gray]">11:27</p>
+                                        <img src="../assets/images/report.svg" alt="report">
+                                    </div>
+                                </div>
+                                <hr class="border-[1px] border-[gray]/50">
+                                <div class="flex pb-[5px] items-center justify-between">
+                                    <div class="flex gap-[15px]">
+                                        <img class="w-[40px] h-[40px] rounded-[50%]" src="../assets/images/bg-fone.jpg"
+                                            alt="">
+                                        <div class="flex flex-col justify-between gap-[0px]">
+                                            <h2 class="text-[16px] font-bold text-[white]">Begzod</h2>
+                                            <div class="flex items-center gap-[5px]">
+                                                <img class="w-[16px] h-[16px]" src="../assets/images/call.svg"
+                                                    alt="call">
+                                                <p class="text-[12px] text-[gray]">сотовый</p>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    <div class="flex items-center gap-[7px]">
+                                        <p class="text-[12px] text-[gray]">11:27</p>
+                                        <img src="../assets/images/report.svg" alt="report">
+                                    </div>
+                                </div>
+                                <hr class="border-[1px] border-[gray]/50">
+                                <div class="flex pb-[5px] items-center justify-between">
+                                    <div class="flex gap-[15px]">
+                                        <img class="w-[40px] h-[40px] rounded-[50%]" src="../assets/images/bg-fone.jpg"
+                                            alt="">
+                                        <div class="flex flex-col justify-between gap-[0px]">
+                                            <h2 class="text-[16px] font-bold text-[white]">Begzod</h2>
+                                            <div class="flex items-center gap-[5px]">
+                                                <img class="w-[16px] h-[16px]" src="../assets/images/call.svg"
+                                                    alt="call">
+                                                <p class="text-[12px] text-[gray]">сотовый</p>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    <div class="flex items-center gap-[7px]">
+                                        <p class="text-[12px] text-[gray]">11:27</p>
+                                        <img src="../assets/images/report.svg" alt="report">
+                                    </div>
+                                </div>
+                                <hr class="border-[1px] border-[gray]/50">
+                                <div class="flex pb-[5px] items-center justify-between">
+                                    <div class="flex gap-[15px]">
+                                        <img class="w-[40px] h-[40px] rounded-[50%]" src="../assets/images/bg-fone.jpg"
+                                            alt="">
+                                        <div class="flex flex-col justify-between gap-[0px]">
+                                            <h2 class="text-[16px] font-bold text-[white]">Begzod</h2>
+                                            <div class="flex items-center gap-[5px]">
+                                                <img class="w-[16px] h-[16px]" src="../assets/images/call.svg"
+                                                    alt="call">
+                                                <p class="text-[12px] text-[gray]">сотовый</p>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    <div class="flex items-center gap-[7px]">
+                                        <p class="text-[12px] text-[gray]">11:27</p>
+                                        <img src="../assets/images/report.svg" alt="report">
+                                    </div>
+                                </div>
+                                <hr class="border-[1px] border-[gray]/50">
+                                <div class="flex pb-[5px] items-center justify-between">
+                                    <div class="flex gap-[15px]">
+                                        <img class="w-[40px] h-[40px] rounded-[50%]" src="../assets/images/bg-fone.jpg"
+                                            alt="">
+                                        <div class="flex flex-col justify-between gap-[0px]">
+                                            <h2 class="text-[16px] font-bold text-[white]">Begzod</h2>
+                                            <div class="flex items-center gap-[5px]">
+                                                <img class="w-[16px] h-[16px]" src="../assets/images/call.svg"
+                                                    alt="call">
+                                                <p class="text-[12px] text-[gray]">сотовый</p>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    <div class="flex items-center gap-[7px]">
+                                        <p class="text-[12px] text-[gray]">11:27</p>
+                                        <img src="../assets/images/report.svg" alt="report">
+                                    </div>
+                                </div>
+                                <hr class="border-[1px] border-[gray]/50">
+                                <div class="flex pb-[5px] items-center justify-between">
+                                    <div class="flex gap-[15px]">
+                                        <img class="w-[40px] h-[40px] rounded-[50%]" src="../assets/images/bg-fone.jpg"
+                                            alt="">
+                                        <div class="flex flex-col justify-between gap-[0px]">
+                                            <h2 class="text-[16px] font-bold text-[white]">Begzod</h2>
+                                            <div class="flex items-center gap-[5px]">
+                                                <img class="w-[16px] h-[16px]" src="../assets/images/call.svg"
+                                                    alt="call">
+                                                <p class="text-[12px] text-[gray]">сотовый</p>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    <div class="flex items-center gap-[7px]">
+                                        <p class="text-[12px] text-[gray]">11:27</p>
+                                        <img src="../assets/images/report.svg" alt="report">
+                                    </div>
+                                </div>
+                                <hr class="border-[1px] border-[gray]/50">
+                                <div class="flex pb-[5px] items-center justify-between">
+                                    <div class="flex gap-[15px]">
+                                        <img class="w-[40px] h-[40px] rounded-[50%]" src="../assets/images/bg-fone.jpg"
+                                            alt="">
+                                        <div class="flex flex-col justify-between gap-[0px]">
+                                            <h2 class="text-[16px] font-bold text-[white]">Begzod</h2>
+                                            <div class="flex items-center gap-[5px]">
+                                                <img class="w-[16px] h-[16px]" src="../assets/images/call.svg"
+                                                    alt="call">
+                                                <p class="text-[12px] text-[gray]">сотовый</p>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    <div class="flex items-center gap-[7px]">
+                                        <p class="text-[12px] text-[gray]">11:27</p>
+                                        <img src="../assets/images/report.svg" alt="report">
+                                    </div>
+                                </div>
+                                <hr class="border-[1px] border-[gray]/50">
+                                <div class="flex pb-[5px] items-center justify-between">
+                                    <div class="flex gap-[15px]">
+                                        <img class="w-[40px] h-[40px] rounded-[50%]" src="../assets/images/bg-fone.jpg"
+                                            alt="">
+                                        <div class="flex flex-col justify-between gap-[0px]">
+                                            <h2 class="text-[16px] font-bold text-[white]">Begzod</h2>
+                                            <div class="flex items-center gap-[5px]">
+                                                <img class="w-[16px] h-[16px]" src="../assets/images/call.svg"
+                                                    alt="call">
+                                                <p class="text-[12px] text-[gray]">сотовый</p>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    <div class="flex items-center gap-[7px]">
+                                        <p class="text-[12px] text-[gray]">11:27</p>
+                                        <img src="../assets/images/report.svg" alt="report">
+                                    </div>
+                                </div>
+                                <hr class="border-[1px] border-[gray]/50">
+                                <div class="flex pb-[5px] items-center justify-between">
+                                    <div class="flex gap-[15px]">
+                                        <img class="w-[40px] h-[40px] rounded-[50%]" src="../assets/images/bg-fone.jpg"
+                                            alt="">
+                                        <div class="flex flex-col justify-between gap-[0px]">
+                                            <h2 class="text-[16px] font-bold text-[white]">Begzod</h2>
+                                            <div class="flex items-center gap-[5px]">
+                                                <img class="w-[16px] h-[16px]" src="../assets/images/call.svg"
+                                                    alt="call">
+                                                <p class="text-[12px] text-[gray]">сотовый</p>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    <div class="flex items-center gap-[7px]">
+                                        <p class="text-[12px] text-[gray]">11:27</p>
+                                        <img src="../assets/images/report.svg" alt="report">
+                                    </div>
+                                </div>
+                                <hr class="border-[1px] border-[gray]/50">
+                                <div class="flex pb-[5px] items-center justify-between">
+                                    <div class="flex gap-[15px]">
+                                        <img class="w-[40px] h-[40px] rounded-[50%]" src="../assets/images/bg-fone.jpg"
+                                            alt="">
+                                        <div class="flex flex-col justify-between gap-[0px]">
+                                            <h2 class="text-[16px] font-bold text-[white]">Begzod</h2>
+                                            <div class="flex items-center gap-[5px]">
+                                                <img class="w-[16px] h-[16px]" src="../assets/images/call.svg"
+                                                    alt="call">
+                                                <p class="text-[12px] text-[gray]">сотовый</p>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    <div class="flex items-center gap-[7px]">
+                                        <p class="text-[12px] text-[gray]">11:27</p>
+                                        <img src="../assets/images/report.svg" alt="report">
+                                    </div>
+                                </div>
+                                <hr class="border-[1px] border-[gray]/50">
+                                <div class="flex pb-[5px] items-center justify-between">
+                                    <div class="flex gap-[15px]">
+                                        <img class="w-[40px] h-[40px] rounded-[50%]" src="../assets/images/bg-fone.jpg"
+                                            alt="">
+                                        <div class="flex flex-col justify-between gap-[0px]">
+                                            <h2 class="text-[16px] font-bold text-[white]">Begzod</h2>
+                                            <div class="flex items-center gap-[5px]">
+                                                <img class="w-[16px] h-[16px]" src="../assets/images/call.svg"
+                                                    alt="call">
+                                                <p class="text-[12px] text-[gray]">сотовый</p>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    <div class="flex items-center gap-[7px]">
+                                        <p class="text-[12px] text-[gray]">11:27</p>
+                                        <img src="../assets/images/report.svg" alt="report">
+                                    </div>
+                                </div>
+                                <hr class="border-[1px] border-[gray]/50">
+                                <div class="flex pb-[5px] items-center justify-between">
+                                    <div class="flex gap-[15px]">
+                                        <img class="w-[40px] h-[40px] rounded-[50%]" src="../assets/images/bg-fone.jpg"
+                                            alt="">
+                                        <div class="flex flex-col justify-between gap-[0px]">
+                                            <h2 class="text-[16px] font-bold text-[white]">Begzod</h2>
+                                            <div class="flex items-center gap-[5px]">
+                                                <img class="w-[16px] h-[16px]" src="../assets/images/call.svg"
+                                                    alt="call">
+                                                <p class="text-[12px] text-[gray]">сотовый</p>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    <div class="flex items-center gap-[7px]">
+                                        <p class="text-[12px] text-[gray]">11:27</p>
+                                        <img src="../assets/images/report.svg" alt="report">
+                                    </div>
+                                </div>
+                                <hr class="border-[1px] border-[gray]/50">
+                                <div class="flex pb-[5px] items-center justify-between">
+                                    <div class="flex gap-[15px]">
+                                        <img class="w-[40px] h-[40px] rounded-[50%]" src="../assets/images/bg-fone.jpg"
+                                            alt="">
+                                        <div class="flex flex-col justify-between gap-[0px]">
+                                            <h2 class="text-[16px] font-bold text-[white]">Begzod</h2>
+                                            <div class="flex items-center gap-[5px]">
+                                                <img class="w-[16px] h-[16px]" src="../assets/images/call.svg"
+                                                    alt="call">
+                                                <p class="text-[12px] text-[gray]">сотовый</p>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    <div class="flex items-center gap-[7px]">
+                                        <p class="text-[12px] text-[gray]">11:27</p>
+                                        <img src="../assets/images/report.svg" alt="report">
+                                    </div>
+                                </div>
+                                <hr class="border-[1px] border-[gray]/50">
+                                <div class="flex pb-[5px] items-center justify-between">
+                                    <div class="flex gap-[15px]">
+                                        <img class="w-[40px] h-[40px] rounded-[50%]" src="../assets/images/bg-fone.jpg"
+                                            alt="">
+                                        <div class="flex flex-col justify-between gap-[0px]">
+                                            <h2 class="text-[16px] font-bold text-[white]">Begzod</h2>
+                                            <div class="flex items-center gap-[5px]">
+                                                <img class="w-[16px] h-[16px]" src="../assets/images/call.svg"
+                                                    alt="call">
+                                                <p class="text-[12px] text-[gray]">сотовый</p>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    <div class="flex items-center gap-[7px]">
+                                        <p class="text-[12px] text-[gray]">11:27</p>
+                                        <img src="../assets/images/report.svg" alt="report">
+                                    </div>
+                                </div>
+                                <hr class="border-[1px] border-[gray]/50">
+                            </div>
+                            <span id="call-chiqish"
+                                class="w-[150px] border-b-[5px] absolute bottom-4 left-12 border-[#E3E3E8]/50 ml-[60px] mt-[25px]"></span>
+                        </div>
+                        <div id="sms" class="px-[20px] w-[380px] bg-black">
+                            <div>
+                                <div>
+                                    <h1 class="text-center">Сообщения</h1>
+                                </div>
+                            </div>
+                        </div>
+                        <div id="rejim-bezuk" class="absolute top-12 hidden left-17 text-white  bg-[gray] p-[5px]  rounded-[5px] flex">
+                            <img src="./assets/images/silent.svg" alt="">
+                            <h1 class="">беззвучный режим</h1>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+    <script src="./Js/main.js"></script>
+</body>
+
+</html>
