@@ -10,12 +10,50 @@ document.addEventListener("DOMContentLoaded", () => {
     let callChiqish = document.getElementById("call-chiqish")
     let bezuk = document.getElementById("bezuk")
     let rejimBezuk = document.getElementById("rejim-bezuk")
+    let timeInput = document.getElementById("time-input")
+    let music = document.getElementById("music")
+    let soatgaKirish = document.getElementById("soatga-kirish")
+    let soat = document.getElementById("soat")
+    let soatanChiqish = document.getElementById("soatan-chiqish")
+    soatgaKirish.addEventListener("click", () => {
+        soat.classList.remove("hidden")
+        ichkiEkran.classList.add("hidden")
+        soatanChiqish.classList.remove("hidden")
+    })
+    soatanChiqish.addEventListener("click", () => {
+        soat.classList.add("hidden")
+        ichkiEkran.classList.remove("hidden")
+        soatanChiqish.classList.add("hidden")
+    })
+    let alarm = setInterval(() => {
+        let time = new Date()
+        let currenTime = time.toLocaleTimeString("it-IT")
+        let currenTimeWithoutSekund = currenTime.split(":").slice(0, 2).join(":")
+        console.log(currenTimeWithoutSekund);
+
+        if (timeInput.value === currenTimeWithoutSekund) {
+            music.play()
+        }
+    }, 1000)
+    let pause = document.getElementById("pause")
+     pause.addEventListener("click", () => {
+        clearInterval(alarm)
+        music.pause()
+        music.currentTime = 0
+    })
+    let davomEtish = document.getElementById("davom-etish")
+    davomEtish.addEventListener("click" , () => {
+        setInterval(alarm)
+        music.play()
+        music.currenTime = 0
+    })
+
     let timer;
     bezuk.addEventListener("click", () => {
-        if(!rejimBezuk.classList.contains("hidden")){
-            rejimBezuk.textContent =  "Выключен беззвучный режим ✅"
+        if (!rejimBezuk.classList.contains("hidden")) {
+            rejimBezuk.textContent = "Выключен беззвучный режим ✅"
             clearTimeout(timer)
-        }else{
+        } else {
             rejimBezuk.textContent = "Включен беззвучный режим 🔕";
             rejimBezuk.classList.remove("hidden")
         }

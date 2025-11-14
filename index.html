@@ -28,7 +28,7 @@
                     </button>
                     <div
                         class="max-w-[390px] cursor-pointer relative w-full h-[704px] border-[5px] rounded-[28px] overflow-hidden">
-                        <div id="ekran-home"
+                         <div id="ekran-home"
                             class="bg-[url('./assets/images/bg-fone.jpg')] bg-cover object-cover bg-no-repeat bg-center h-screen">
                             <div class="flex items-center gap-[40px] px-[20px]">
                                 <div>
@@ -62,9 +62,11 @@
                         </div>
                         <div id="ichki-ekran"
                             class="bg-[url('./assets/images/bg-fone.jpg')] hidden bg-cover object-cover bg-no-repeat bg-center h-screen">
-                            <div class="flex items-center gap-[40px] px-[20px]">
+                            <div class="flex items-center gap-[40px]  px-[20px]">
                                 <div>
-                                    <p class="text-[white] text-[14px]">Uzmobile</p>
+                                    <h1 id="clock"
+                                        class="text-[16px] ml-[20px] leading-loose font-semibold  text-white [text-shadow:0_2px_6px_rgba(0,0,0,0.4)] pt-[0px]">
+                                        18:07</h1>
                                 </div>
                                 <div class="bg-black w-[160px] h-[33px] rounded-bl-[15px] rounded-br-[15px]">
                                 </div>
@@ -84,12 +86,12 @@
                                     <img class="w-[320px] h-[65px]" src="./assets/images/mail.png" alt="app">
                                     <p class="text-[white] text-[12px]">Почта</p>
                                 </div>
-                                <div class="flex flex-col items-center  overflow-hidden justify-center">
-                                    <img class="w-[320px] h-[65px]" src="./assets/images/clock.png" alt="app">
-                                    <p class="text-[white] text-[12px]">Почта</p>
+                                <div id="soatga-kirish" class="flex flex-col items-center  overflow-hidden justify-center">
+                                    <img class="w-[320px] h-[65px]" src="./assets/images/clocks.png" alt="app">
+                                    <p class="text-[white] text-[12px]">Часы</p>
                                 </div>
                             </div>
-                            <div class="px-[20px] mt-[415px]">
+                            <div class="px-[20px] mt-[450px]">
                                 <div
                                     class="flex bg-[whitesmoke]/20 items-center gap-[35px] rounded-[50px] py-[7px] justify-center">
                                     <span id="callView" class="bg-[#34C759]  rounded-[99px] p-[8px] p-[4px]">
@@ -103,13 +105,26 @@
                                     </span>
                                 </div>
                             </div>
-
                         </div>
                         <div id=""
                             class="absolute ekran z-1 px-[5px] w-full h-full top-0 rounded-[28px] p-[2px] bg-black left-0">
 
                         </div>
                         <div id="call" class="px-[20px] relative hidden w-[380px] bg-[black]">
+                            <div class="flex items-center gap-[40px]  px-[20px]">
+                                <div>
+                                    <h1 id="clock"
+                                        class="text-[16px] ml-[0px] leading-loose font-semibold text-white [text-shadow:0_2px_6px_rgba(0,0,0,0.4)] pt-[0px]">
+                                        18:07</h1>
+                                </div>
+                                <div class="bg-black w-[160px] h-[33px] rounded-bl-[15px] rounded-br-[15px]">
+                                </div>
+                                <div class="flex items-center gap-[4px] border-b-[2px] border-b-[#E3E3E8]">
+                                    <img class="w-[14px] h-[14px]" src="./assets/images/signal.svg" alt="">
+                                    <p class="text-[white] font-bold text-[12px]">LTE</p>
+                                    <img src="./assets/images/battarey.svg" alt="battarey">
+                                </div>
+                            </div>
                             <h1 class="text-[white] font-bold text-[24px] pt-[8px]">Недавние</h1>
                             <div class="w-full mt-[10px]">
                                 <input
@@ -577,18 +592,55 @@
                                 <hr class="border-[1px] border-[gray]/50">
                             </div>
                             <span id="call-chiqish"
-                                class="w-[150px] border-b-[5px] absolute bottom-4 left-12 border-[#E3E3E8]/50 ml-[60px] mt-[25px]"></span>
+                                class="w-[150px] border-b-[5px] absolute bottom-13 left-14 border-[#E3E3E8]/50 ml-[60px] mt-[25px]"></span>
                         </div>
-                        <div id="sms" class="px-[20px] w-[380px] bg-black">
-                            <div>
-                                <div>
-                                    <h1 class="text-center">Сообщения</h1>
-                                </div>
-                            </div>
-                        </div>
-                        <div id="rejim-bezuk" class="absolute top-12 hidden left-17 text-white  bg-[gray] p-[5px]  rounded-[5px] flex">
+                        <div id="rejim-bezuk"
+                            class="absolute top-12 hidden left-17 text-white  bg-[gray] p-[5px]  rounded-[5px] flex">
                             <img src="./assets/images/silent.svg" alt="">
                             <h1 class="">беззвучный режим</h1>
+                        </div>
+                        <div id="soat" class="px-[20px] hidden w-[380px] bg-black h-screen">
+                            <div class="flex items-center gap-[40px] px-[20px]">
+                                <div>
+                                    <h1 id="clock"
+                                        class="text-[16px] text-center font-semibold text-white [text-shadow:0_2px_6px_rgba(0,0,0,0.4)] pt-[0px]">
+                                        18:07</h1>
+                                </div>
+                                <div class="bg-black w-[160px] h-[33px] rounded-bl-[15px] rounded-br-[15px]">
+                                </div>
+                                <div class="flex items-center gap-[4px] border-b-[2px] border-b-[#E3E3E8]">
+                                    <img class="w-[14px] h-[14px]" src="./assets/images/signal.svg" alt="">
+                                    <p class="text-[white] font-bold text-[12px]">LTE</p>
+                                    <img src="./assets/images/battarey.svg" alt="battarey">
+                                </div>
+                            </div>
+                            <div class="mt-[180px]">
+                                <div class="flex flex-col justify-between gap-[20px]">
+                                    <input id="time-input"
+                                        class="w-full border-[1px] border-white text-[white] bg-[gray]/50 py-[6px] rounded-[10px] px-[8px]"
+                                        placeholder="" type="time">
+                                    <button class="w-full text-white border border-blue-400 
+                                bg-gradient-to-r from-blue-500 via-blue-600 to-blue-700
+                                rounded-lg p-3 font-medium shadow-md hover:shadow-lg transition">
+                                        <p>Budilnik qo'yish</p>
+                                    </button>
+                                    <audio id="music" src="./assets/music/horor multi muzik.mp3" controls class="w-full"></audio>
+                                    <div class="flex items-center gap-[8px]">
+                                        <button id="pause" class="w-full text-white border border-red-400
+                                         bg-gradient-to-r from-red-500 via-red-600 to-red-700
+                                         rounded-lg p-3 font-medium shadow-md hover:shadow-lg transition">
+                                            To'xtatish
+                                        </button>
+                                        <button id="davom-etish" class="w-full text-white border border-green-400
+                                    bg-gradient-to-r from-green-300 via-green-400 to-green-500
+                                     rounded-lg p-3 font-medium shadow-md hover:shadow-lg transition">
+                                            Davom etish
+                                        </button>
+                                    </div>
+                                </div>
+                                <span id="soatan-chiqish"
+                                    class="w-[150px] border-b-[5px] absolute bottom-5 left-14 border-[#E3E3E8]/50 ml-[60px] mt-[25px]"></span>
+                            </div>
                         </div>
                     </div>
                 </div>
